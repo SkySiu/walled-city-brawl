@@ -1,6 +1,6 @@
 /* Newest version when online, last played version when offline.
    Other games share this web address, so only this game's own caches are ever cleared. */
-const PRE='walled-city-brawl-',CACHE=PRE+'14',CORE=['./','index.html','manifest.json','icon-192.png','icon-512.png'];
+const PRE='walled-city-brawl-',CACHE=PRE+'15',CORE=['./','index.html','manifest.json','icon-192.png','icon-512.png'];
 const CDN=['cdnjs.cloudflare.com','fonts.googleapis.com','fonts.gstatic.com'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith(PRE)&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
