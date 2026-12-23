@@ -7,7 +7,8 @@ Play: https://skysiu.github.io/walled-city-brawl/
 Ten fighters: Tiger (lava, fists), Dragon (fire, kicks), Lion (lightning, grabs), Monkey (earth, tricks),
 Crane (wind, flight), Snake (venom, pets), Peacock (ice, fans), Axolotl (life, healing), Mantis (wood, ambush)
 and Crow (dark, shadows). They share the same basic punches and kicks; everything after that is their own,
-and so are the techniques they can learn. The harder combos hit harder.
+and so are the techniques they can learn. FIST is always the upper body, KICK is always the legs, and quick taps
+are done in the order you made them. The harder combos hit harder.
 
 On Android, open the link in Chrome and tap the corner arrows for full screen,
 or use the Chrome menu, "Add to Home screen", to open it full screen like an app.
