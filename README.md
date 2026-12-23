@@ -37,6 +37,8 @@ whoever you are; what comes out of them is different for all ten:
 | KICK KICK | GO | kick him off and go after him |
 | KICK FIST | REACH | kick him off and reach for him |
 
+A button shows how long its move has left: its colour runs out while the move is on, and a white ring runs round it while something it left behind is still there.
+
 Quick taps are done in the order you made them. The harder combos hit harder. MOVES on the title screen shows all of them, live.
 
 On Android, open the link in Chrome and tap the corner arrows for full screen,
