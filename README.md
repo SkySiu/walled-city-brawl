@@ -8,6 +8,18 @@ Ten fighters: Tiger (lava, fists), Dragon (fire, kicks), Lion (lightning, grabs)
 Crane (wind, flight), Snake (venom, pets), Peacock (ice, fans), Axolotl (life, healing), Mantis (wood, ambush)
 and Crow (dark, shadows). Each has nine or ten combos and specials, and no two fighters share one.
 
+A run is twenty-five streets in five parts of town, 1-1 to 5-5: the lanes, the fishball works, the rooftops, the pier and the
+dragon gate. Every part ends with somebody who has a trick of their own to find out: Butcher Fong, Doctor Molar,
+Madam Swallowtail, Old Eight (it never leaves the water, so you fight its arms) and the Dragonhead, who remembers the last three
+combos you hit him with.
+
+The street watches how you fight. If you live in the air, burn people, freeze them, stun them or grab them, sooner or later
+somebody turns up who has an answer to exactly that.
+
+Techniques are taught by eight masters: Shadow, Street, Fireworks, Iron, Wine, Fortune, Beasts and Water. Four of them are in
+town on any one night, mostly not the ones from last time. Learn three different techniques from one master and he shows you
+his secret. On top of that every fighter has five or six techniques nobody else can learn, and thinks of three of them in a run.
+
 They all live in a tea room. The button with your fighter's face on the title screen opens it: tap anybody to meet them
 and see their moves, or walk around. The middle door leads to the fight, the left one to training, the right one to the Wuguan.
 FIGHT and TRAIN on the title screen start at once, with whoever you chose last.
