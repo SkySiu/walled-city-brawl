@@ -11,7 +11,8 @@ and Crow (dark, shadows). Each has nine or ten combos and specials, and no two f
 The first of Dragon, Tiger and Lion is yours for nothing. Everybody else joins you in the tea room for coins.
 Every fighter has a wuguan of their own, and nothing bought in one counts in another:
 
-- MOVES: seven sashes, white to gold. Each opens a move, and you see it done before you pay for it.
+- MOVES: with the white sash the easiest moves are yours, from the first night on. The next five, yellow to black, open one more move each, always
+  from easy to hard (the third is the big SPECIAL), and you see it done before you pay for it. Gold lets you carry two scrolls.
 - TRAINING: power, health, special, footwork, guard and fortune, five steps each. The third and the fifth are something new to do.
 - SCROLLS: a technique of their own to carry along from the first street on.
 
@@ -58,7 +59,12 @@ whoever you are; what comes out of them is different for all ten:
 
 A button shows how long its move has left: its colour runs out while the move is on, and a white ring runs round it while something it left behind is still there.
 
-Quick taps are done in the order you made them. The harder combos hit harder. MOVES on the title screen shows all of them, live.
+Quick taps are done in the order you made them. MOVES on the title screen shows all of them, live, in the order you learn them.
+
+The one to three dots next to a move say how hard it is. Nobody gives them out by hand: every button you have to get right counts one (the same one again and
+again is only one), and whatever else the move asks for counts on top: something to do after it, a button to hold, a direction, a wall or a puddle, and most of
+all a press on the flash. The more a move asks of you, the more it brings, and that is the same for all ten fighters: it hits harder, it fills your SPECIAL,
+and for a moment nobody near you dares to hit back.
 
 On Android, open the link in Chrome and tap the corner arrows for full screen,
 or use the Chrome menu, "Add to Home screen", to open it full screen like an app.
